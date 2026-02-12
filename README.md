@@ -36,4 +36,4 @@ Edit `lib/config.ts`:
 
 ## Contact form
 
-The form submits to `/api/contact` and logs payloads to the server console, returning `{ ok: true }`. For production, replace console logging with your email/CRM pipeline.
+The form submits to `/api/contact` and performs basic payload validation before logging payloads to the server console. Valid requests return `{ ok: true }`; invalid payloads return HTTP 400. For production, replace console logging with your email/CRM pipeline.
